@@ -1,0 +1,34 @@
+# Unity generated folders
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+/Recordings/
+
+# IDE / generated project files
+/.vs/
+/.vscode/
+**/.vs/
+**/.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
+*.svd
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Imported/third-party assets not written for this project
+/Assets/Petal Particles - Cherry Petals/
+/Assets/Petal Particles - Cherry Petals.meta
+/Assets/TextMesh Pro/
+/Assets/TextMesh Pro.meta
+*.unitypackage
